@@ -8,3 +8,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Update the example config with all available options and comments
