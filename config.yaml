@@ -6,3 +6,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Fix incorrect type hint that was causing mypy to fail in CI
