@@ -4,3 +4,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Handle the case when the config file exists but is not readable
+
+# Adjust default timeout value to prevent premature connection drops
