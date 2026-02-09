@@ -2,3 +2,5 @@
 
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Improve test coverage for the helpers module to above 90%
