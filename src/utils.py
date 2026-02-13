@@ -6,3 +6,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Improve the default config so it works out of the box for dev
+
+# Simplify the main loop by extracting request handling into a dedicated function

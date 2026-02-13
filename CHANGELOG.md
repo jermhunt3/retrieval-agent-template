@@ -9,3 +9,6 @@
 
 ## 2026-02-13
 - Handle the case when the config file exists but is not readable
+
+## 2026-02-13
+- Refactor the data layer to separate read and write paths
