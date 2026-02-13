@@ -6,3 +6,6 @@
 
 ## 2026-02-09
 - Implement proper backoff with jitter for the retry logic
+
+## 2026-02-13
+- Handle the case when the config file exists but is not readable
