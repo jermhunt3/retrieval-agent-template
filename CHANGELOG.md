@@ -15,3 +15,6 @@
 
 ## 2026-02-17
 - Handle connection reset by the peer without crashing the worker
+
+## 2026-02-17
+- Handle the case when the config file exists but is not readable
