@@ -18,3 +18,6 @@
 
 ## 2026-02-17
 - Handle the case when the config file exists but is not readable
+
+## 2026-02-17
+- Fix the encoding issue when reading config files with non-ASCII
