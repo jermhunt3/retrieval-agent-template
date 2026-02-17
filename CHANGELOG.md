@@ -12,3 +12,6 @@
 
 ## 2026-02-13
 - Refactor the data layer to separate read and write paths
+
+## 2026-02-17
+- Handle connection reset by the peer without crashing the worker
