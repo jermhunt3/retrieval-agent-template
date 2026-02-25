@@ -8,3 +8,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Support passing secrets via a separate file for security
