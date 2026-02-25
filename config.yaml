@@ -20,3 +20,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Update the deployment docs with the new environment variables
+
+# Handle timeout gracefully and return a clear error to the caller

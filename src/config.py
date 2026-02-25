@@ -6,3 +6,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Bump the Docker base image to get the latest security patches
+
+# Handle edge case when the response body is empty but status is 200
