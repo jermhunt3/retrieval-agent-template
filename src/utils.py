@@ -10,3 +10,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Support passing secrets via a separate file for security
+
+# Bump dependency to get the security fix for the reported CVE
