@@ -22,3 +22,5 @@
 # Update the deployment docs with the new environment variables
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement fallback to default value when config key is missing

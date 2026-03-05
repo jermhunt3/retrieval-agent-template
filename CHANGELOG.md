@@ -21,3 +21,6 @@
 
 ## 2026-02-17
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2026-03-05
+- Implement basic rate limiting to avoid overwhelming the downstream service
