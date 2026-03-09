@@ -26,3 +26,5 @@
 # Implement fallback to default value when config key is missing
 
 # Refactor config loading into a separate module for better testability
+
+# Simplify the CLI by merging the two similar subcommands into one

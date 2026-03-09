@@ -14,3 +14,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Support passing secrets via a separate file for security
+
+# Update the changelog with the fixes included in this release
