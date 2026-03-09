@@ -10,3 +10,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Bump the version and tag the release in the repo
