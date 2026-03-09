@@ -12,3 +12,5 @@
 # Support passing secrets via a separate file for security
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Support passing secrets via a separate file for security
