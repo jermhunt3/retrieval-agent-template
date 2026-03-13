@@ -28,3 +28,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Fix incorrect type hint that was causing mypy to fail in CI
