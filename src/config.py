@@ -12,3 +12,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Implement a simple health check endpoint for the load balancer
+
+# Support both relative and absolute paths for the config file

@@ -16,3 +16,5 @@
 # Support passing secrets via a separate file for security
 
 # Update the changelog with the fixes included in this release
+
+# Improve error message when the required env var is not set
