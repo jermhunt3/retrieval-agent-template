@@ -24,3 +24,6 @@
 
 ## 2026-03-05
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2026-03-13
+- Remove the experimental feature that didn't make it into the release
