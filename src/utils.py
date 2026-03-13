@@ -18,3 +18,5 @@
 # Update the changelog with the fixes included in this release
 
 # Improve error message when the required env var is not set
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
