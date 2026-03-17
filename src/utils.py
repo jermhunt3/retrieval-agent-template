@@ -22,3 +22,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Remove hardcoded credentials and move to env-based configuration
