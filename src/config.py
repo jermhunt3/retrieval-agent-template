@@ -14,3 +14,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Support both relative and absolute paths for the config file
+
+# Implement retry logic for the API client when the remote returns 5xx
