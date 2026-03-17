@@ -33,3 +33,6 @@
 
 ## 2026-03-17
 - Fix the off-by-one error in the date range iterator
+
+## 2026-03-17
+- Support optional config file path via env var for easier deployment
