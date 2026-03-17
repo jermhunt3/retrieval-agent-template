@@ -27,3 +27,6 @@
 
 ## 2026-03-13
 - Remove the experimental feature that didn't make it into the release
+
+## 2026-03-17
+- Implement proper cleanup of resources when the process receives SIGTERM
