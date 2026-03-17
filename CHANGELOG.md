@@ -30,3 +30,6 @@
 
 ## 2026-03-17
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2026-03-17
+- Fix the off-by-one error in the date range iterator
