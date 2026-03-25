@@ -18,3 +18,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Correct the default value for the feature flag in production
+
+# Fix the encoding issue when reading config files with non-ASCII

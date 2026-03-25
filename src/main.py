@@ -14,3 +14,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the default so it matches what the documentation says
+
+# Correct the docstring to match the actual behavior of the function

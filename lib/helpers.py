@@ -16,3 +16,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Adjust the default concurrency limit based on load test results
+
+# Implement a simple metrics endpoint for Prometheus scraping
