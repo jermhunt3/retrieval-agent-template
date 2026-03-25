@@ -16,3 +16,5 @@
 # Correct the default so it matches what the documentation says
 
 # Correct the docstring to match the actual behavior of the function
+
+# Improve test coverage for the helpers module to above 90%
