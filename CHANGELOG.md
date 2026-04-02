@@ -42,3 +42,6 @@
 
 ## 2026-04-02
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2026-04-02
+- Implement fallback to default value when config key is missing
