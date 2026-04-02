@@ -20,3 +20,5 @@
 # Correct the default value for the feature flag in production
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Correct the comparison that was using the wrong operator
