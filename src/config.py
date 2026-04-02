@@ -24,3 +24,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Simplify error messages so they are actionable for the end user
+
+# Fix the ordering of middleware so auth runs before the handler
