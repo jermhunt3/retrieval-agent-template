@@ -28,3 +28,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Update the example config with all available options and comments
