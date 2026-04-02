@@ -36,3 +36,6 @@
 
 ## 2026-03-17
 - Support optional config file path via env var for easier deployment
+
+## 2026-04-02
+- Refactor utils to use a single source of truth for default values

@@ -22,3 +22,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Correct the comparison that was using the wrong operator
+
+# Simplify error messages so they are actionable for the end user
