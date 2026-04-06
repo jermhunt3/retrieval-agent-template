@@ -30,3 +30,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Update the example config with all available options and comments
+
+# Correct the default so it matches what the documentation says
