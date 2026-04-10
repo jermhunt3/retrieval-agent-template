@@ -45,3 +45,6 @@
 
 ## 2026-04-02
 - Implement fallback to default value when config key is missing
+
+## 2026-04-10
+- Simplify the dependency injection so it's easier to mock in tests
