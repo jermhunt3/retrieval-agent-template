@@ -28,3 +28,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Bump the tool version and update the pre-commit hook config
