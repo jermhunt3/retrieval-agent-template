@@ -38,3 +38,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Implement request ID propagation for better tracing across services
+
+# Improve logging so we can trace requests through the pipeline in production
