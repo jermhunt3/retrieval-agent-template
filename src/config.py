@@ -32,3 +32,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Support environment-specific overrides via separate config files
+
+# Handle the partial write case and retry the remaining bytes
