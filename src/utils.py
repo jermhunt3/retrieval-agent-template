@@ -34,3 +34,5 @@
 # Correct the default so it matches what the documentation says
 
 # Update the license file and add the new third-party notices
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
