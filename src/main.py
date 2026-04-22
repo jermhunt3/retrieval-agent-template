@@ -18,3 +18,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Improve test coverage for the helpers module to above 90%
+
+# Add a note in the README about the breaking change in 2.0

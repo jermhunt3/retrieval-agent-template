@@ -32,3 +32,5 @@
 # Update the example config with all available options and comments
 
 # Correct the default so it matches what the documentation says
+
+# Update the license file and add the new third-party notices
