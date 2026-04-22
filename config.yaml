@@ -42,3 +42,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Update the example config with all available options and comments
+
+# Support config reload without restart via SIGHUP or file watch

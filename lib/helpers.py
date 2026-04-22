@@ -20,3 +20,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Handle the case when the config file exists but is not readable
+
+# Support both relative and absolute paths for the config file

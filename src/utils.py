@@ -40,3 +40,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Bump the library version and pin the dependency in requirements
+
+# Clean up the TODO comments that were already addressed
