@@ -18,3 +18,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Handle the case when the config file exists but is not readable
