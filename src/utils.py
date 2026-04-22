@@ -36,3 +36,5 @@
 # Update the license file and add the new third-party notices
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Handle the redirect response and follow it to get the final resource
