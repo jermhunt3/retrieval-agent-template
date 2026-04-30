@@ -48,3 +48,6 @@
 
 ## 2026-04-10
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2026-04-30
+- Improve the default config so it works out of the box for dev
