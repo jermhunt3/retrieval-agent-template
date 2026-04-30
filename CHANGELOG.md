@@ -51,3 +51,6 @@
 
 ## 2026-04-30
 - Improve the default config so it works out of the box for dev
+
+## 2026-04-30
+- Handle the redirect response and follow it to get the final resource

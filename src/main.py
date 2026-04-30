@@ -22,3 +22,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Handle the case when the external service returns an empty list
+
+# Correct the comparison that was using the wrong operator
