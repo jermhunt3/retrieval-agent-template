@@ -24,3 +24,5 @@
 # Support both relative and absolute paths for the config file
 
 # Clean up debug print statements before the release
+
+# Remove deprecated CLI flag and update docs to use the new option
