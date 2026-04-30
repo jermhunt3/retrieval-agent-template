@@ -22,3 +22,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Support both relative and absolute paths for the config file
+
+# Clean up debug print statements before the release
