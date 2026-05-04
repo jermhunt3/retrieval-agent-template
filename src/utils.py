@@ -42,3 +42,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Clean up the TODO comments that were already addressed
+
+# Implement fallback to default value when config key is missing
