@@ -40,3 +40,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Implement proper backoff with jitter for the retry logic
+
+# Fix the encoding issue when reading config files with non-ASCII
