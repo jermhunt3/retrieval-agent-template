@@ -44,3 +44,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Implement fallback to default value when config key is missing
+
+# Improve the startup time by lazy-loading the heavy modules
