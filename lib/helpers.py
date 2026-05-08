@@ -30,3 +30,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Bump the tool version and update the pre-commit hook config
+
+# Refactor the main entry point to make it easier to test

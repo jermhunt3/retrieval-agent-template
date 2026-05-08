@@ -54,3 +54,6 @@
 
 ## 2026-04-30
 - Handle the redirect response and follow it to get the final resource
+
+## 2026-05-08
+- Simplify the main loop by extracting request handling into a dedicated function
