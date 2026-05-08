@@ -28,3 +28,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Update README with installation steps and environment variable documentation
+
+# Bump the tool version and update the pre-commit hook config
