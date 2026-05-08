@@ -26,3 +26,5 @@
 # Clean up debug print statements before the release
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Update README with installation steps and environment variable documentation
