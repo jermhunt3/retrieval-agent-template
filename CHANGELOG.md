@@ -60,3 +60,6 @@
 
 ## 2026-05-12
 - Improve the error recovery when the database connection is lost
+
+## 2026-05-12
+- Simplify error messages so they are actionable for the end user

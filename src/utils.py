@@ -50,3 +50,5 @@
 # Improve error message when the required env var is not set
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Clean up the test fixtures and move shared data to a single file
