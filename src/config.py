@@ -44,3 +44,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Implement proper backoff with jitter for the retry logic
+
+# Implement a simple metrics endpoint for Prometheus scraping
