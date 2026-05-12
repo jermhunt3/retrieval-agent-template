@@ -24,3 +24,5 @@
 # Handle the case when the external service returns an empty list
 
 # Correct the comparison that was using the wrong operator
+
+# Correct the logic that determined whether to use cache or not

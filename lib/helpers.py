@@ -32,3 +32,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Refactor the main entry point to make it easier to test
+
+# Add a small delay between retries to avoid thundering herd
