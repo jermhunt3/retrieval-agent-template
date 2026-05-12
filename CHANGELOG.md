@@ -57,3 +57,6 @@
 
 ## 2026-05-08
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2026-05-12
+- Improve the error recovery when the database connection is lost

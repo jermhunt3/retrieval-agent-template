@@ -46,3 +46,5 @@
 # Implement fallback to default value when config key is missing
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Improve error message when the required env var is not set
