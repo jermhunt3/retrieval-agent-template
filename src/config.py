@@ -46,3 +46,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Implement proper backoff with jitter for the retry logic

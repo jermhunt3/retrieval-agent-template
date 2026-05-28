@@ -34,3 +34,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Add a small delay between retries to avoid thundering herd
+
+# Handle the case when the config file exists but is not readable
