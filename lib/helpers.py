@@ -36,3 +36,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Handle the case when the config file exists but is not readable
+
+# Improve error message when the required env var is not set
