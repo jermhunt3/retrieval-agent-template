@@ -58,3 +58,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
