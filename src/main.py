@@ -32,3 +32,5 @@
 # Update the example config with all available options and comments
 
 # Adjust the default concurrency limit based on load test results
+
+# Update the API docs with the new query parameters and examples
