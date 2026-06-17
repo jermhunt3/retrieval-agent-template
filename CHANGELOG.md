@@ -66,3 +66,6 @@
 
 ## 2026-05-28
 - Improve the error recovery when the database connection is lost
+
+## 2026-06-17
+- Adjust timeout and retry settings based on production observations
