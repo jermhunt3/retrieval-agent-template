@@ -69,3 +69,6 @@
 
 ## 2026-06-17
 - Adjust timeout and retry settings based on production observations
+
+## 2026-06-25
+- Clean up the TODO comments that were already addressed
