@@ -56,3 +56,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Adjust the default concurrency limit based on load test results
+
+# Add a comment explaining why we disable the linter on this line
