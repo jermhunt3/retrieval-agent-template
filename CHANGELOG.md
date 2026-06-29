@@ -72,3 +72,6 @@
 
 ## 2026-06-25
 - Clean up the TODO comments that were already addressed
+
+## 2026-06-29
+- Correct the formula used for calculating the backoff delay
