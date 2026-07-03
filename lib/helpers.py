@@ -40,3 +40,5 @@
 # Improve error message when the required env var is not set
 
 # Simplify the validation flow by reusing the same schema
+
+# Implement retry logic for the API client when the remote returns 5xx

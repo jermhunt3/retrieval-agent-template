@@ -48,3 +48,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Implement proper backoff with jitter for the retry logic
+
+# Handle the case when the external service returns an empty list

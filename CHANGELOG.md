@@ -75,3 +75,6 @@
 
 ## 2026-06-29
 - Correct the formula used for calculating the backoff delay
+
+## 2026-07-03
+- Fix the memory leak in the long-running worker process
