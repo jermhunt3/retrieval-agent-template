@@ -78,3 +78,6 @@
 
 ## 2026-07-03
 - Fix the memory leak in the long-running worker process
+
+## 2026-07-07
+- Adjust the pool size to match the actual concurrency we need
