@@ -50,3 +50,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Handle the case when the external service returns an empty list
+
+# Refactor the main entry point to make it easier to test

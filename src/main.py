@@ -44,3 +44,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Implement a simple health check endpoint for the load balancer
+
+# Refactor config loading into a separate module for better testability
