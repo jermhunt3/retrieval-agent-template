@@ -46,3 +46,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Fix race condition in the cache that could return stale data under load
+
+# Add validation for the config schema before applying settings

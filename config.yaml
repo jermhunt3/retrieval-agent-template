@@ -62,3 +62,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Implement a simple health check endpoint for the load balancer
+
+# Simplify the CLI by merging the two similar subcommands into one
