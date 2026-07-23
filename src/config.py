@@ -52,3 +52,5 @@
 # Handle the case when the external service returns an empty list
 
 # Refactor the main entry point to make it easier to test
+
+# Update the API docs with the new query parameters and examples

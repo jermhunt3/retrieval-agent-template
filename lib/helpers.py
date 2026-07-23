@@ -48,3 +48,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Add validation for the config schema before applying settings
+
+# Update dependencies and resolve compatibility warning from pytest
