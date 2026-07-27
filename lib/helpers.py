@@ -50,3 +50,5 @@
 # Add validation for the config schema before applying settings
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
