@@ -64,3 +64,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Improve error message when the required env var is not set
