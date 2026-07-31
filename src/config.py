@@ -56,3 +56,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Implement proper backoff with jitter for the retry logic
+
+# Adjust the queue size to prevent drops under burst traffic
