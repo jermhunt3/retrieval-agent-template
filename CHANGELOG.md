@@ -81,3 +81,6 @@
 
 ## 2026-07-07
 - Adjust the pool size to match the actual concurrency we need
+
+## 2026-07-31
+- Fix bug where the parser would hang on malformed input
