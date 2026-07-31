@@ -58,3 +58,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Update the deployment docs with the new environment variables
