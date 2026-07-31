@@ -54,3 +54,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Update the API docs with the new query parameters and examples
+
+# Implement proper backoff with jitter for the retry logic

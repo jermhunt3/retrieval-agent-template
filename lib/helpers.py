@@ -52,3 +52,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Support loading config from multiple files with later overriding earlier
