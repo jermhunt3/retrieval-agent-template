@@ -54,3 +54,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Support loading config from multiple files with later overriding earlier
+
+# Correct the formula used for calculating the backoff delay

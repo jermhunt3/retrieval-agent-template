@@ -48,3 +48,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Simplify the main loop by extracting request handling into a dedicated function
