@@ -66,3 +66,5 @@
 # Implement fallback to default value when config key is missing
 
 # Remove the temporary debug endpoint before the release
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

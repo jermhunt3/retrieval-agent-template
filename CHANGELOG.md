@@ -87,3 +87,6 @@
 
 ## 2026-08-04
 - Refactor the helper to accept an optional callback for progress
+
+## 2026-08-04
+- Support custom headers in the client for API key or auth tokens
