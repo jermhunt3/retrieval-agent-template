@@ -52,3 +52,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Clean up the deprecated alias and point callers to the new name

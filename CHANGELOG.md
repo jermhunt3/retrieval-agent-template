@@ -84,3 +84,6 @@
 
 ## 2026-07-31
 - Fix bug where the parser would hang on malformed input
+
+## 2026-08-04
+- Refactor the helper to accept an optional callback for progress
