@@ -90,3 +90,6 @@
 
 ## 2026-08-04
 - Support custom headers in the client for API key or auth tokens
+
+## 2026-08-04
+- Implement proper cleanup of resources when the process receives SIGTERM
