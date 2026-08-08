@@ -56,3 +56,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Correct the formula used for calculating the backoff delay
+
+# Update the contributing guide with the new review process
