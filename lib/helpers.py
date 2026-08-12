@@ -58,3 +58,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Update the contributing guide with the new review process
+
+# Support passing secrets via a separate file for security

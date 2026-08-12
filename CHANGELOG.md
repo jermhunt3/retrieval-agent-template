@@ -93,3 +93,6 @@
 
 ## 2026-08-04
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2026-08-12
+- Implement basic rate limiting to avoid overwhelming the downstream service
