@@ -96,3 +96,6 @@
 
 ## 2026-08-12
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2026-08-16
+- Improve the CLI help text so it's clear how to use each option
