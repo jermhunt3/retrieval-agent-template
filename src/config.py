@@ -60,3 +60,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Update the deployment docs with the new environment variables
+
+# Simplify the auth flow by using a single token source

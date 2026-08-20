@@ -56,3 +56,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Add a note in the README about the breaking change in 2.0
+
+# Adjust log level for noisy messages that were filling the logs
