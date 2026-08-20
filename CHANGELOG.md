@@ -99,3 +99,6 @@
 
 ## 2026-08-16
 - Improve the CLI help text so it's clear how to use each option
+
+## 2026-08-20
+- Clean up the commented-out code that was left from debugging

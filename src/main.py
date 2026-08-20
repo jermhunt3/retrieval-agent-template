@@ -58,3 +58,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Bump the library version and pin the dependency in requirements
