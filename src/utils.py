@@ -70,3 +70,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Correct the default path used when no config file is specified
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

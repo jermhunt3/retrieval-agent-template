@@ -62,3 +62,5 @@
 # Update the deployment docs with the new environment variables
 
 # Simplify the auth flow by using a single token source
+
+# Bump the library version and pin the dependency in requirements
