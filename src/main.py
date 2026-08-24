@@ -60,3 +60,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Bump the library version and pin the dependency in requirements
+
+# Implement proper backoff with jitter for the retry logic
