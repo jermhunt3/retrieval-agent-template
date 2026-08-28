@@ -102,3 +102,6 @@
 
 ## 2026-08-20
 - Clean up the commented-out code that was left from debugging
+
+## 2026-08-28
+- Add validation for the config schema before applying settings
