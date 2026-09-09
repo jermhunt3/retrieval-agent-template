@@ -64,3 +64,5 @@
 # Simplify the auth flow by using a single token source
 
 # Bump the library version and pin the dependency in requirements
+
+# Simplify the config merge logic so overrides are predictable
