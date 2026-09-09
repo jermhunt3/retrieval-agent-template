@@ -105,3 +105,6 @@
 
 ## 2026-08-28
 - Add validation for the config schema before applying settings
+
+## 2026-09-09
+- Remove the experimental feature that didn't make it into the release

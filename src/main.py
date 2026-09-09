@@ -66,3 +66,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
