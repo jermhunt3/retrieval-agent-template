@@ -74,3 +74,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Clean up the commented-out code that was left from debugging
+
+# Clean up duplicate logic between the sync and async code paths

@@ -62,3 +62,5 @@
 # Support passing secrets via a separate file for security
 
 # Update the example config with all available options and comments
+
+# Simplify the config validation by using a declarative schema
