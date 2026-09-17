@@ -66,3 +66,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Simplify the config merge logic so overrides are predictable
+
+# Improve performance by caching the result of the expensive lookup

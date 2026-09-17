@@ -64,3 +64,5 @@
 # Update the example config with all available options and comments
 
 # Simplify the config validation by using a declarative schema
+
+# Handle the duplicate key case by merging the values instead of failing
