@@ -70,3 +70,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Fix the memory leak in the long-running worker process
+
+# Improve error message when the required env var is not set
