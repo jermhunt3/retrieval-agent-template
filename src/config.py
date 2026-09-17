@@ -68,3 +68,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Improve performance by caching the result of the expensive lookup
+
+# Refactor the main entry point to make it easier to test
