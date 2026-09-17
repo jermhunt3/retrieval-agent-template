@@ -76,3 +76,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Update dependencies and resolve compatibility warning from pytest
