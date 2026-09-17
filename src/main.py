@@ -72,3 +72,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Improve error message when the required env var is not set
+
+# Support both YAML and JSON config formats for flexibility

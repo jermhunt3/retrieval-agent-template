@@ -70,3 +70,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Refactor the main entry point to make it easier to test
+
+# Support optional config file path via env var for easier deployment
