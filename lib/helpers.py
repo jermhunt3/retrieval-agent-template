@@ -66,3 +66,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Bump dependency to get the security fix for the reported CVE
