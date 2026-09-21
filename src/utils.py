@@ -82,3 +82,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Refactor the data layer to separate read and write paths
+
+# Handle the case when the external service returns an empty list
