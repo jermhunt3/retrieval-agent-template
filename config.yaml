@@ -82,3 +82,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Implement proper backoff with jitter for the retry logic
+
+# Adjust the pool size to match the actual concurrency we need
