@@ -72,3 +72,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Support optional config file path via env var for easier deployment
+
+# Fix the encoding issue when reading config files with non-ASCII

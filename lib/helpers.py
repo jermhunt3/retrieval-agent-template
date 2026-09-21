@@ -68,3 +68,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Support passing secrets via a separate file for security
