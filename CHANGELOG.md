@@ -108,3 +108,6 @@
 
 ## 2026-09-09
 - Remove the experimental feature that didn't make it into the release
+
+## 2026-09-25
+- Add a smoke test that runs in CI to catch obvious regressions

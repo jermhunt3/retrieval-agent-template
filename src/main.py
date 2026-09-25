@@ -74,3 +74,5 @@
 # Improve error message when the required env var is not set
 
 # Support both YAML and JSON config formats for flexibility
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
