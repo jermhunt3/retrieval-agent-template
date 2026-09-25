@@ -76,3 +76,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Simplify the CLI by merging the two similar subcommands into one
