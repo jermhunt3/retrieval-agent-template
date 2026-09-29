@@ -76,3 +76,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Correct the logic that determined whether to use cache or not
+
+# Remove the feature flag now that the feature is fully rolled out

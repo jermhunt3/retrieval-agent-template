@@ -111,3 +111,6 @@
 
 ## 2026-09-25
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2026-09-29
+- Simplify the dependency injection so it's easier to mock in tests
