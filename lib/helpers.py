@@ -72,3 +72,5 @@
 # Support passing secrets via a separate file for security
 
 # Simplify the validation flow by reusing the same schema
+
+# Implement a simple metrics endpoint for Prometheus scraping

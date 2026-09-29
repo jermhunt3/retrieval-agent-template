@@ -78,3 +78,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Implement a small in-memory cache for the config to avoid re-reading
