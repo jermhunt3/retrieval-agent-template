@@ -88,3 +88,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Improve the CLI help text so it's clear how to use each option
