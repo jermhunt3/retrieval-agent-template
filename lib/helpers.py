@@ -76,3 +76,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Refactor the helper to accept an optional callback for progress
