@@ -86,3 +86,5 @@
 # Handle the case when the external service returns an empty list
 
 # Update README with installation steps and environment variable documentation
+
+# Improve the startup time by lazy-loading the heavy modules
