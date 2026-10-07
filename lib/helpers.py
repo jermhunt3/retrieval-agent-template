@@ -74,3 +74,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up the test fixtures and move shared data to a single file
