@@ -78,3 +78,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Implement retry logic for the API client when the remote returns 5xx
