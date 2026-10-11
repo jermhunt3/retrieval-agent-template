@@ -78,3 +78,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Refactor the helper to accept an optional callback for progress
+
+# Clean up duplicate logic between the sync and async code paths
