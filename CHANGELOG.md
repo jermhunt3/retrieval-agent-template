@@ -117,3 +117,6 @@
 
 ## 2026-10-11
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2026-10-11
+- Support both relative and absolute paths for the config file
