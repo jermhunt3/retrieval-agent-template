@@ -92,3 +92,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Adjust default timeout value to prevent premature connection drops
