@@ -123,3 +123,6 @@
 
 ## 2026-10-15
 - Adjust the default concurrency limit based on load test results
+
+## 2026-10-15
+- Refactor the helper to accept an optional callback for progress

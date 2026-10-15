@@ -82,3 +82,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Fix the memory leak in the long-running worker process
+
+# Fix the encoding issue when reading config files with non-ASCII
