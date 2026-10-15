@@ -80,3 +80,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Fix the memory leak in the long-running worker process

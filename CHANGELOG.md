@@ -120,3 +120,6 @@
 
 ## 2026-10-11
 - Support both relative and absolute paths for the config file
+
+## 2026-10-15
+- Adjust the default concurrency limit based on load test results
