@@ -88,3 +88,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Improve test coverage for the helpers module to above 90%
+
+# Add a smoke test that runs in CI to catch obvious regressions
