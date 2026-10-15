@@ -84,3 +84,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Update documentation to reflect the new API and usage examples
