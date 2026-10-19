@@ -84,3 +84,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Add integration test that covers the full flow from request to response
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
