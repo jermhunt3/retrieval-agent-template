@@ -126,3 +126,6 @@
 
 ## 2026-10-15
 - Refactor the helper to accept an optional callback for progress
+
+## 2026-10-19
+- Update the API docs with the new query parameters and examples
