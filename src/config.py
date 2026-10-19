@@ -90,3 +90,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Improve the CLI help text so it's clear how to use each option
