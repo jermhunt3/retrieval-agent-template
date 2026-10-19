@@ -84,3 +84,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

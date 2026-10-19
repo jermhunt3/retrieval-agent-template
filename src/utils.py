@@ -94,3 +94,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Handle the duplicate key case by merging the values instead of failing
