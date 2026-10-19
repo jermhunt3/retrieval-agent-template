@@ -92,3 +92,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Update dependencies and resolve compatibility warning from pytest

@@ -129,3 +129,6 @@
 
 ## 2026-10-19
 - Update the API docs with the new query parameters and examples
+
+## 2026-10-19
+- Fix bug where the parser would hang on malformed input

@@ -82,3 +82,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Support loading config from multiple files with later overriding earlier
+
+# Add integration test that covers the full flow from request to response
