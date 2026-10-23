@@ -135,3 +135,6 @@
 
 ## 2026-10-23
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2026-10-23
+- Handle connection reset by the peer without crashing the worker

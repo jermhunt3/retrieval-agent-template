@@ -94,3 +94,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Support custom headers in the client for API key or auth tokens
