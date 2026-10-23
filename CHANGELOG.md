@@ -132,3 +132,6 @@
 
 ## 2026-10-19
 - Fix bug where the parser would hang on malformed input
+
+## 2026-10-23
+- Clean up unused imports and fix formatting to match the project style guide

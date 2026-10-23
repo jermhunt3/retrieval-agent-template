@@ -86,3 +86,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Correct the default path used when no config file is specified
