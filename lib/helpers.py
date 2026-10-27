@@ -90,3 +90,5 @@
 # Correct the default path used when no config file is specified
 
 # Improve the error recovery when the database connection is lost
+
+# Implement a simple metrics endpoint for Prometheus scraping
