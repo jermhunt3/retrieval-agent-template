@@ -96,3 +96,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Support custom headers in the client for API key or auth tokens
+
+# Simplify the config merge logic so overrides are predictable

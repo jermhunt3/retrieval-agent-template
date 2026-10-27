@@ -138,3 +138,6 @@
 
 ## 2026-10-23
 - Handle connection reset by the peer without crashing the worker
+
+## 2026-10-27
+- Handle edge case when the response body is empty but status is 200
