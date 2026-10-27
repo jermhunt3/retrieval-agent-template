@@ -98,3 +98,5 @@
 # Update the changelog with the fixes included in this release
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Handle the redirect response and follow it to get the final resource
