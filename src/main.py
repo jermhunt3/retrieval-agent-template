@@ -86,3 +86,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Refactor exports so the public API is clearer and easier to use
