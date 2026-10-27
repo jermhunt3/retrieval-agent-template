@@ -98,3 +98,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Adjust the default concurrency limit based on load test results
+
+# Simplify the validation flow by reusing the same schema
