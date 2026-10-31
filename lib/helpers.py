@@ -92,3 +92,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up the commented-out code that was left from debugging
