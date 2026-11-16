@@ -88,3 +88,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Correct typo in the error message shown when validation fails

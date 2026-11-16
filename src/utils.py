@@ -102,3 +102,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Correct the logic that determined whether to use cache or not
+
+# Implement proper cleanup of resources when the process receives SIGTERM
