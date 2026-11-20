@@ -144,3 +144,6 @@
 
 ## 2026-11-20
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2026-11-20
+- Simplify the auth flow by using a single token source
