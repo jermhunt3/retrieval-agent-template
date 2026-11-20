@@ -106,3 +106,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Update documentation to reflect the new API and usage examples
