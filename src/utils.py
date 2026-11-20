@@ -108,3 +108,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Update documentation to reflect the new API and usage examples
+
+# Handle the partial write case and retry the remaining bytes

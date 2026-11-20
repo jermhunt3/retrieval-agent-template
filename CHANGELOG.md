@@ -141,3 +141,6 @@
 
 ## 2026-10-27
 - Handle edge case when the response body is empty but status is 200
+
+## 2026-11-20
+- Improve the startup time by lazy-loading the heavy modules
