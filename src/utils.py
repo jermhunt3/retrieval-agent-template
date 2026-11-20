@@ -104,3 +104,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Adjust the batch size to reduce memory usage on large inputs
