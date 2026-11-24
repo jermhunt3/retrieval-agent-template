@@ -147,3 +147,6 @@
 
 ## 2026-11-20
 - Simplify the auth flow by using a single token source
+
+## 2026-11-24
+- Simplify the dependency injection so it's easier to mock in tests
