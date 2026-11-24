@@ -98,3 +98,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Clean up the formatting and run the linter on the changed files
+
+# Adjust buffer size for the stream reader to reduce memory usage
